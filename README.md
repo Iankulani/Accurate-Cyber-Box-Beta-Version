@@ -35,11 +35,12 @@ cd Accurate-Cyber-Box-Beta-Version
 ```bash
 python3 cyber_drill.py
 ```
-## How to run on docker 
+# How to run on docker
+
 ```bash
 docker build image
 ```
 
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/Accurate-Cyber-Box-Beta-Version&type=Date)](https://star-history.com/#Iankulani/Accurate-Cyber-Box-Beta-Version&Date)
